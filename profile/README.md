@@ -20,6 +20,8 @@ A resume bullet could read “Prevented double bookings in a lab scheduler with 
 
 Use your own work and results. Label a class or personal project clearly. If you share a repository, give readers a short way to reproduce the result using sample data.
 
+Try the [printable resume bullet worksheet](https://github.com/ambinax/.github/blob/main/resume-worksheet.md) with a classmate or career coach. It includes a blank exercise, three worked examples and a checklist for reviewing claims.
+
 [Browse 14 resume examples by job title](https://applyrix.com/resume-examples) for more ideas, including entry-level alternatives. The examples are free to read without an account.
 
 ## Ambinax Chat
